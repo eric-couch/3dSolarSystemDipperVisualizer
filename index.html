@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kansas City Sky - Solar System & Constellations</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="canvas"></canvas>
+      <div id="info-panel" class="panel">
+        <h2>Seasonal vs Circumpolar Constellations</h2>
+        <div class="explanation">
+          <p><strong>Seasonal constellations</strong> rise and set as Earth orbits the Sun. The Local Sidereal Time (LST) shifts through the year, making different constellations visible at night.</p>
+          <p><strong>Circumpolar constellations</strong> never set below the horizon. For Northern Hemisphere observers, a star is circumpolar if:</p>
+          <p class="formula">Declination &gt; 90° - Latitude</p>
+          <p>For Kansas City (lat ≈ 39.1°N), the threshold is <strong>≈ +50.9°</strong>. Any star with Dec &gt; 50.9° never sets.</p>
+          
+          <h3>☀️ The Sun's Effect</h3>
+          <p>During daytime, the Sun's brightness washes out most stars, making them invisible to the naked eye. However, <strong>circumpolar stars remain in their positions</strong> in the sky—they're just hidden by sunlight!</p>
+          <p>The Big and Little Dipper stay above (or near) the horizon at Kansas City's latitude, even when the Sun is up. At night, when the Sun is on the opposite side of Earth, these circumpolar constellations become visible again.</p>
+        </div>
+        <div id="constellation-status" class="status">
+          <h3>Current Status:</h3>
+          <div id="status-content"></div>
+        </div>
+        <div class="legend">
+          <h3>Legend:</h3>
+          <div class="legend-item"><span class="color-box visible"></span> Above Horizon (Night)</div>
+          <div class="legend-item"><span class="color-box circumpolar"></span> Circumpolar (never sets)</div>
+          <div class="legend-item"><span class="color-box below"></span> Below Horizon</div>
+          <div class="legend-item"><span class="color-box sun"></span> ☀️ Sun (when above horizon)</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

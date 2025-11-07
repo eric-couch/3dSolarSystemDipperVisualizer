@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+#canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Info Panel */
+.panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 380px;
+  max-height: calc(100vh - 40px);
+  background: rgba(0, 10, 30, 0.92);
+  border: 1px solid rgba(100, 150, 255, 0.3);
+  border-radius: 8px;
+  padding: 20px;
+  overflow-y: auto;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.panel h2 {
+  color: #4da6ff;
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #4da6ff;
+  padding-bottom: 8px;
+}
+
+.panel h3 {
+  color: #66b3ff;
+  font-size: 15px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.explanation {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #cce6ff;
+}
+
+.explanation p {
+  margin-bottom: 12px;
+}
+
+.explanation strong {
+  color: #80d4ff;
+}
+
+.formula {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-left: 3px solid #ffaa00;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: #ffcc66;
+  margin: 10px 0;
+}
+
+.status {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(100, 150, 255, 0.2);
+}
+
+#status-content {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#status-content p {
+  margin-bottom: 8px;
+}
+
+#status-content .small {
+  font-size: 11px;
+  color: #99c2ff;
+  margin-left: 15px;
+  margin-top: -5px;
+}
+
+#status-content hr {
+  border: none;
+  border-top: 1px solid rgba(100, 150, 255, 0.2);
+  margin: 12px 0;
+}
+
+/* Legend */
+.legend {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(100, 150, 255, 0.2);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.color-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  margin-right: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.color-box.visible {
+  background: #50ffff;
+}
+
+.color-box.circumpolar {
+  background: #ffd700;
+}
+
+.color-box.below {
+  background: #4d4d4d;
+}
+
+.color-box.sun {
+  background: #ffff00;
+  box-shadow: 0 0 8px #ffaa00;
+}
+
+/* Warning message styling */
+.warning {
+  background: rgba(255, 165, 0, 0.1);
+  border-left: 3px solid #ffaa00;
+  padding: 8px;
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+/* Scrollbar styling */
+.panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+.panel::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.panel::-webkit-scrollbar-thumb {
+  background: rgba(100, 150, 255, 0.5);
+  border-radius: 4px;
+}
+
+.panel::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 150, 255, 0.7);
+}
+
+/* lil-gui customization */
+.lil-gui {
+  --background-color: rgba(0, 10, 30, 0.92) !important;
+  --widget-color: rgba(100, 150, 255, 0.3) !important;
+  --focus-color: rgba(77, 166, 255, 0.6) !important;
+  --hover-color: rgba(100, 150, 255, 0.4) !important;
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+  backdrop-filter: blur(10px);
+}
+
+.lil-gui.root {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .panel {
+    width: calc(100% - 40px);
+    max-width: 380px;
+  }
+  
+  .lil-gui.root {
+    width: calc(100% - 40px);
+    max-width: 300px;
+  }
+}
+
+@media (max-height: 600px) {
+  .panel {
+    font-size: 12px;
+  }
+  
+  .panel h2 {
+    font-size: 16px;
+  }
+  
+  .panel h3 {
+    font-size: 14px;
+  }
+}

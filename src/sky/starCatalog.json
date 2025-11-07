@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "name": "Polaris",
+    "commonName": "North Star",
+    "ra": 2.530,
+    "dec": 89.264,
+    "mag": 1.98,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 2,
+    "name": "Kochab",
+    "commonName": "Beta UMi",
+    "ra": 14.845,
+    "dec": 74.155,
+    "mag": 2.08,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 3,
+    "name": "Pherkad",
+    "commonName": "Gamma UMi",
+    "ra": 15.345,
+    "dec": 71.834,
+    "mag": 3.05,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 4,
+    "name": "Yildun",
+    "commonName": "Delta UMi",
+    "ra": 17.537,
+    "dec": 86.586,
+    "mag": 4.35,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 5,
+    "name": "Epsilon UMi",
+    "commonName": "Epsilon UMi",
+    "ra": 16.766,
+    "dec": 82.037,
+    "mag": 4.23,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 6,
+    "name": "Zeta UMi",
+    "commonName": "Zeta UMi",
+    "ra": 15.734,
+    "dec": 77.794,
+    "mag": 4.29,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 7,
+    "name": "Eta UMi",
+    "commonName": "Eta UMi",
+    "ra": 16.292,
+    "dec": 75.755,
+    "mag": 4.95,
+    "constellation": "Ursa Minor"
+  },
+  {
+    "id": 11,
+    "name": "Dubhe",
+    "commonName": "Alpha UMa",
+    "ra": 11.062,
+    "dec": 61.751,
+    "mag": 1.79,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 12,
+    "name": "Merak",
+    "commonName": "Beta UMa",
+    "ra": 11.031,
+    "dec": 56.382,
+    "mag": 2.37,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 13,
+    "name": "Phecda",
+    "commonName": "Gamma UMa",
+    "ra": 11.897,
+    "dec": 53.695,
+    "mag": 2.44,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 14,
+    "name": "Megrez",
+    "commonName": "Delta UMa",
+    "ra": 12.257,
+    "dec": 57.032,
+    "mag": 3.31,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 15,
+    "name": "Alioth",
+    "commonName": "Epsilon UMa",
+    "ra": 12.900,
+    "dec": 55.960,
+    "mag": 1.77,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 16,
+    "name": "Mizar",
+    "commonName": "Zeta UMa",
+    "ra": 13.399,
+    "dec": 54.925,
+    "mag": 2.27,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 17,
+    "name": "Alkaid",
+    "commonName": "Eta UMa",
+    "ra": 13.792,
+    "dec": 49.313,
+    "mag": 1.86,
+    "constellation": "Ursa Major"
+  },
+  {
+    "id": 21,
+    "name": "Capella",
+    "commonName": "Alpha Aur",
+    "ra": 5.278,
+    "dec": 45.998,
+    "mag": 0.08,
+    "constellation": "Auriga"
+  },
+  {
+    "id": 22,
+    "name": "Vega",
+    "commonName": "Alpha Lyr",
+    "ra": 18.615,
+    "dec": 38.783,
+    "mag": 0.03,
+    "constellation": "Lyra"
+  },
+  {
+    "id": 23,
+    "name": "Arcturus",
+    "commonName": "Alpha Boo",
+    "ra": 14.261,
+    "dec": 19.182,
+    "mag": -0.05,
+    "constellation": "Bootes"
+  },
+  {
+    "id": 24,
+    "name": "Deneb",
+    "commonName": "Alpha Cyg",
+    "ra": 20.690,
+    "dec": 45.280,
+    "mag": 1.25,
+    "constellation": "Cygnus"
+  },
+  {
+    "id": 25,
+    "name": "Altair",
+    "commonName": "Alpha Aql",
+    "ra": 19.846,
+    "dec": 8.868,
+    "mag": 0.77,
+    "constellation": "Aquila"
+  },
+  {
+    "id": 26,
+    "name": "Aldebaran",
+    "commonName": "Alpha Tau",
+    "ra": 4.599,
+    "dec": 16.509,
+    "mag": 0.85,
+    "constellation": "Taurus"
+  },
+  {
+    "id": 27,
+    "name": "Betelgeuse",
+    "commonName": "Alpha Ori",
+    "ra": 5.919,
+    "dec": 7.407,
+    "mag": 0.50,
+    "constellation": "Orion"
+  },
+  {
+    "id": 28,
+    "name": "Rigel",
+    "commonName": "Beta Ori",
+    "ra": 5.242,
+    "dec": -8.202,
+    "mag": 0.13,
+    "constellation": "Orion"
+  },
+  {
+    "id": 29,
+    "name": "Sirius",
+    "commonName": "Alpha CMa",
+    "ra": 6.752,
+    "dec": -16.716,
+    "mag": -1.46,
+    "constellation": "Canis Major"
+  },
+  {
+    "id": 30,
+    "name": "Procyon",
+    "commonName": "Alpha CMi",
+    "ra": 7.655,
+    "dec": 5.225,
+    "mag": 0.38,
+    "constellation": "Canis Minor"
+  },
+  {
+    "id": 31,
+    "name": "Spica",
+    "commonName": "Alpha Vir",
+    "ra": 13.420,
+    "dec": -11.161,
+    "mag": 1.04,
+    "constellation": "Virgo"
+  },
+  {
+    "id": 32,
+    "name": "Antares",
+    "commonName": "Alpha Sco",
+    "ra": 16.490,
+    "dec": -26.432,
+    "mag": 1.09,
+    "constellation": "Scorpius"
+  }
+]
