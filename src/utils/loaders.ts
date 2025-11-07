@@ -39,13 +39,13 @@ export interface ConstellationFile {
  * Load star catalog from JSON file
  */
 export async function loadStarCatalog(): Promise<StarData[]> {
-  return loadJSON<StarData[]>('/src/sky/starCatalog.json');
+  return loadJSON<StarData[]>('/sky/starCatalog.json');
 }
 
 /**
  * Load constellation lines from JSON file
  */
 export async function loadConstellationLines(): Promise<ConstellationData[]> {
-  const data = await loadJSON<ConstellationFile>('/src/sky/constellationLines.json');
+  const data = await loadJSON<ConstellationFile>('/sky/constellationLines.json');
   return data.constellations;
 }

@@ -2,6 +2,8 @@
 
 A Three.js-based web application that demonstrates why some constellations are seasonal while others are circumpolar, from the perspective of Kansas City, USA.
 
+**[🚀 Live Demo](https://YOUR_USERNAME.github.io/3dSolarSystemDipperVisualizer/)** *(Update after deployment)*
+
 ## Features
 
 - **Dual View Modes:**
@@ -32,6 +34,10 @@ A Three.js-based web application that demonstrates why some constellations are s
 ## Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/3dSolarSystemDipperVisualizer.git
+cd 3dSolarSystemDipperVisualizer
+
 # Install dependencies
 npm install
 
@@ -40,7 +46,18 @@ npm run dev
 
 # Build for production
 npm run build
+
+# Preview production build
+npm run preview
 ```
+
+## Deployment
+
+This project is configured for automatic deployment to GitHub Pages.
+
+See **[PUBLISH.md](./PUBLISH.md)** for step-by-step publishing instructions.
+
+See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for detailed deployment options and troubleshooting.
 
 ## Usage
 
