@@ -1,4 +1,4 @@
-# 🚀 Ready to Publish to GitHub Pages!
+    # 🚀 Ready to Publish to GitHub Pages!
 
 Your Kansas City Sky Visualizer is now configured and ready to be published to GitHub Pages.
 
